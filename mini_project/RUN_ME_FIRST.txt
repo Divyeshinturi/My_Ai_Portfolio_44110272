@@ -8,7 +8,7 @@ POSTPULSE — QUICK START
 3. Copy .streamlit/secrets.toml.example to .streamlit/secrets.toml.
 4. Put your own Groq API key in secrets.toml:
       GROQ_API_KEY = "YOUR_REAL_KEY"
-      GROQ_MODEL = "llama-3.3-70b-versatile"
+      GROQ_MODEL = "openai/gpt-oss-120b"
 5. Run:
       streamlit run app.py
 

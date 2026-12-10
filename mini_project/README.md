@@ -71,7 +71,7 @@ social_media_post_performance_analyzer/
 5. Create `.streamlit/secrets.toml` by copying `.streamlit/secrets.toml.example`, then add your key:
    ```toml
    GROQ_API_KEY = "YOUR_REAL_KEY"
-   GROQ_MODEL = "llama-3.3-70b-versatile"
+   GROQ_MODEL = "openai/gpt-oss-120b"
    ```
    Alternatively, set `GROQ_API_KEY` and `GROQ_MODEL` as environment variables. Never commit a real API key.
 6. Start the app:
@@ -116,7 +116,7 @@ The live Groq API call is not included in offline tests. It must be checked usin
 
 ## Groq integration
 
-The project uses the official Groq Python SDK and the Chat Completions API. It requests JSON mode and independently validates the response in Python because JSON mode guarantees JSON syntax, not the complete application-specific schema. The model ID is configurable through `GROQ_MODEL`; the default is `llama-3.3-70b-versatile`.
+The project uses the official Groq Python SDK and the Chat Completions API. It requests JSON mode and independently validates the response in Python because JSON mode guarantees JSON syntax, not the complete application-specific schema. The model ID is configurable through `GROQ_MODEL`; the default is `openai/gpt-oss-120b`.
 
 Official references:
 - Groq quickstart: https://console.groq.com/docs/quickstart

@@ -21,7 +21,7 @@ from logic import (
 
 st.set_page_config(page_title="PostPulse | Social Media Analyzer", page_icon="📊", layout="wide")
 
-MODEL_NAME = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL_NAME = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 st.markdown("""
 <style>
