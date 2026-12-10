@@ -1,0 +1,121 @@
+post_id,platform,post_type,posted_at,caption,likes,comments,shares
+POST001,Instagram,Text,2026-01-04 13:00:00,A community built on creativity,334,44,0
+POST002,LinkedIn,Carousel,2026-01-07 18:00:00,What effective teamwork looks like,217,50,37
+POST003,X,Video,2026-01-10 10:00:00,One useful idea for your next project #Teamwork #Teamwork,209,5,27
+POST004,Instagram,Video,2026-01-13 15:00:00,The details make the difference,326,10,51
+POST005,LinkedIn,Image,2026-01-16 20:00:00,Three lessons from building a product What do you think?,319,45,13
+POST006,X,Text,2026-01-19 12:00:00,Build. Test. Learn. Repeat. #Teamwork #Growth,148,43,9
+POST007,Instagram,Carousel,2026-01-22 17:00:00,The details make the difference,249,40,37
+POST008,LinkedIn,Carousel,2026-01-25 09:00:00,A lesson our team learned this month,93,66,49
+POST009,X,Video,2026-01-28 14:00:00,Here is a simple way to start #Innovation #Growth,436,32,36
+POST010,Instagram,Image,2026-01-31 19:00:00,Your reminder to keep learning What do you think?,121,45,11
+POST011,LinkedIn,Text,2026-02-03 11:00:00,✨ A lesson our team learned this month 🚀,208,4,4
+POST012,X,Text,2026-02-06 16:00:00,What would you add to this list? #Growth #Innovation,230,33,7
+POST013,Instagram,Carousel,2026-02-09 08:00:00,What are you creating this week?,54,43,14
+POST014,LinkedIn,Video,2026-02-12 13:00:00,Three lessons from building a product,434,21,37
+POST015,X,Image,2026-02-15 18:00:00,Build. Test. Learn. Repeat. #Design #Design What do you think?,277,41,33
+POST016,Instagram,Image,2026-02-18 10:00:00,What are you creating this week?,272,30,4
+POST017,LinkedIn,Text,2026-02-21 15:00:00, ,135,9,3
+POST018,X,Carousel,2026-02-24 20:00:00,What would you add to this list? #Teamwork #Teamwork,260,50,36
+POST019,Instagram,Video,2026-02-27 12:00:00,Small steps create big changes,0,0,0
+POST020,LinkedIn,Video,2026-03-02 17:00:00,The future belongs to curious learners What do you think?,184,39,54
+POST021,X,Image,2026-03-05 09:00:00,Build. Test. Learn. Repeat. #Community #Innovation,91,9,6
+POST022,Instagram,Text,2026-03-08 14:00:00,✨ Behind the scenes of our latest project 🚀,300,10,32
+POST023,LinkedIn,Carousel,2026-03-11 19:00:00,What effective teamwork looks like,164,13,28
+POST024,X,Carousel,2026-03-14 11:00:00,Progress beats perfection #Learning #Ideas,380,49,42
+POST025,Instagram,Video,2026-03-17 16:00:00,The details make the difference What do you think?,345,33,27
+POST026,LinkedIn,Image,2026-03-20 08:00:00,A practical framework for better decisions,278,33,30
+POST027,X,Text,2026-03-23 13:00:00,What would you add to this list? #Ideas #Design,203,20,18
+POST028,Instagram,Text,2026-03-26 18:00:00,The details make the difference,64,40,13
+POST029,LinkedIn,Carousel,2026-03-29 10:00:00,The future belongs to curious learners,224,63,2
+POST030,X,Video,2026-04-01 15:00:00,Here is a simple way to start #Growth #Teamwork What do you think?,454,21,49
+POST031,Instagram,Image,2026-04-04 20:00:00,Small steps create big changes,115,49,40
+POST032,LinkedIn,Image,2026-04-07 12:00:00,A practical framework for better decisions,288,9,17
+POST033,X,Text,2026-04-10 17:00:00,✨ Build. Test. Learn. Repeat. #Teamwork #Innovation 🚀,44,28,8
+POST034,Instagram,Carousel,2026-04-13 09:00:00, ,49,22,14
+POST035,LinkedIn,Video,2026-04-16 14:00:00,A lesson our team learned this month What do you think?,253,9,9
+POST036,X,Video,2026-04-19 19:00:00,What would you add to this list? #Ideas #Growth,517,58,13
+POST037,Instagram,Image,2026-04-22 11:00:00,The details make the difference,213,10,18
+POST038,LinkedIn,Text,2026-04-25 16:00:00,Three lessons from building a product,0,0,0
+POST039,X,Carousel,2026-04-28 08:00:00,Build. Test. Learn. Repeat. #Innovation #Ideas,375,18,43
+POST040,Instagram,Carousel,2026-05-01 13:00:00,What are you creating this week? What do you think?,421,66,13
+POST041,LinkedIn,Video,2026-05-04 18:00:00,Three lessons from building a product,85,55,2
+POST042,X,Image,2026-05-07 10:00:00,A quick tip worth saving #Ideas #Learning,282,53,15
+POST043,Instagram,Text,2026-05-10 15:00:00,Your reminder to keep learning,50,37,4
+POST044,LinkedIn,Text,2026-05-13 20:00:00,✨ How we turned feedback into action 🚀,69,16,1
+POST045,X,Carousel,2026-05-16 12:00:00,What would you add to this list? #Growth #Community What do you think?,254,24,20
+POST046,Instagram,Video,2026-05-19 17:00:00,Your reminder to keep learning,71,16,24
+POST047,LinkedIn,Image,2026-05-22 09:00:00,The future belongs to curious learners,45,35,20
+POST048,X,Image,2026-05-25 14:00:00,One useful idea for your next project #Community #Innovation,405,40,10
+POST049,Instagram,Text,2026-05-28 19:00:00,Your reminder to keep learning,215,4,12
+POST050,LinkedIn,Carousel,2026-01-01 11:00:00,The future belongs to curious learners What do you think?,306,30,39
+POST051,X,Video,2026-01-04 16:00:00, ,249,28,13
+POST052,Instagram,Video,2026-01-07 08:00:00,Your reminder to keep learning,321,8,21
+POST053,LinkedIn,Image,2026-01-10 13:00:00,Three lessons from building a product,358,8,9
+POST054,X,Text,2026-01-13 18:00:00,Build. Test. Learn. Repeat. #Design #Growth,24,8,7
+POST055,Instagram,Carousel,2026-01-16 10:00:00,✨ What are you creating this week? What do you think? 🚀,78,56,49
+POST056,LinkedIn,Carousel,2026-01-19 15:00:00,A practical framework for better decisions,208,43,3
+POST057,X,Video,2026-01-22 20:00:00,One useful idea for your next project #Teamwork #Community,0,0,0
+POST058,Instagram,Image,2026-01-25 12:00:00,Small steps create big changes,82,37,39
+POST059,LinkedIn,Text,2026-01-28 17:00:00,Three lessons from building a product,67,37,35
+POST060,X,Text,2026-01-31 09:00:00,Here is a simple way to start #Design #Innovation What do you think?,49,42,4
+POST061,Instagram,Carousel,2026-02-03 14:00:00,Behind the scenes of our latest project,69,38,14
+POST062,LinkedIn,Video,2026-02-06 19:00:00,The future belongs to curious learners,464,25,59
+POST063,X,Image,2026-02-09 11:00:00,Progress beats perfection #Design #Ideas,212,37,8
+POST064,Instagram,Image,2026-02-12 16:00:00,Small steps create big changes,66,21,33
+POST065,LinkedIn,Text,2026-02-15 08:00:00,A lesson our team learned this month What do you think?,240,11,9
+POST066,X,Carousel,2026-02-18 13:00:00,✨ One useful idea for your next project #Growth #Design 🚀,90,57,34
+POST067,Instagram,Video,2026-02-21 18:00:00,Small steps create big changes,457,58,20
+POST068,LinkedIn,Video,2026-02-24 10:00:00, ,157,70,12
+POST069,X,Image,2026-02-27 15:00:00,Build. Test. Learn. Repeat. #Learning #Community,269,29,45
+POST070,Instagram,Text,2026-03-02 20:00:00,Behind the scenes of our latest project What do you think?,46,24,20
+POST071,LinkedIn,Carousel,2026-03-05 12:00:00,What effective teamwork looks like,220,20,27
+POST072,X,Carousel,2026-03-08 17:00:00,Progress beats perfection #Learning #Design,492,4,25
+POST073,Instagram,Video,2026-03-11 09:00:00,A community built on creativity,517,21,18
+POST074,LinkedIn,Image,2026-03-14 14:00:00,A practical framework for better decisions,164,29,39
+POST075,X,Text,2026-03-17 19:00:00,What would you add to this list? #Community #Innovation What do you think?,104,19,32
+POST076,Instagram,Text,2026-03-20 11:00:00,A community built on creativity,0,0,0
+POST077,LinkedIn,Carousel,2026-03-23 16:00:00,✨ How we turned feedback into action 🚀,58,40,2
+POST078,X,Video,2026-03-26 08:00:00,Here is a simple way to start #Innovation #Innovation,409,36,22
+POST079,Instagram,Image,2026-03-29 13:00:00,The details make the difference,99,43,2
+POST080,LinkedIn,Image,2026-04-01 18:00:00,A practical framework for better decisions What do you think?,239,29,17
+POST081,X,Text,2026-04-04 10:00:00,A quick tip worth saving #Teamwork #Innovation,45,23,25
+POST082,Instagram,Carousel,2026-04-07 15:00:00,A community built on creativity,182,4,43
+POST083,LinkedIn,Video,2026-04-10 20:00:00,A practical framework for better decisions,299,2,37
+POST084,X,Video,2026-04-13 12:00:00,One useful idea for your next project #Innovation #Community,183,8,5
+POST085,Instagram,Image,2026-04-16 17:00:00, ,77,4,32
+POST086,LinkedIn,Text,2026-04-19 09:00:00,Three lessons from building a product,262,7,5
+POST087,X,Carousel,2026-04-22 14:00:00,Here is a simple way to start #Ideas #Growth,196,9,40
+POST088,Instagram,Carousel,2026-04-25 19:00:00,✨ A community built on creativity 🚀,327,45,33
+POST089,LinkedIn,Video,2026-04-28 11:00:00,A lesson our team learned this month,124,67,52
+POST090,X,Image,2026-05-01 16:00:00,Build. Test. Learn. Repeat. #Learning #Growth What do you think?,341,4,17
+POST091,Instagram,Text,2026-05-04 08:00:00,Small steps create big changes,173,23,3
+POST092,LinkedIn,Text,2026-05-07 13:00:00,A lesson our team learned this month,171,38,8
+POST093,X,Carousel,2026-05-10 18:00:00,One useful idea for your next project #Design #Community,190,3,3
+POST094,Instagram,Video,2026-05-13 10:00:00,Your reminder to keep learning,422,48,39
+POST095,LinkedIn,Image,2026-05-16 15:00:00,A lesson our team learned this month What do you think?,0,0,0
+POST096,X,Image,2026-05-19 20:00:00,A quick tip worth saving #Community #Teamwork,243,39,35
+POST097,Instagram,Text,2026-05-22 12:00:00,Small steps create big changes,228,6,29
+POST098,LinkedIn,Carousel,2026-05-25 17:00:00,Three lessons from building a product,133,19,46
+POST099,X,Video,2026-05-28 09:00:00,✨ Build. Test. Learn. Repeat. #Community #Teamwork 🚀,521,47,4
+POST100,Instagram,Video,2026-01-01 14:00:00,Behind the scenes of our latest project What do you think?,236,14,29
+POST101,LinkedIn,Image,2026-01-04 19:00:00,A lesson our team learned this month,296,19,18
+POST102,X,Text,2026-01-07 11:00:00, ,223,7,34
+POST103,Instagram,Carousel,2026-01-10 16:00:00,A community built on creativity,357,44,48
+POST104,LinkedIn,Carousel,2026-01-13 08:00:00,How we turned feedback into action,156,28,54
+POST105,X,Video,2026-01-16 13:00:00,One useful idea for your next project #Learning #Design What do you think?,454,71,2
+POST106,Instagram,Image,2026-01-19 18:00:00,Behind the scenes of our latest project,204,51,19
+POST107,LinkedIn,Text,2026-01-22 10:00:00,How we turned feedback into action,68,21,18
+POST108,X,Text,2026-01-25 15:00:00,Build. Test. Learn. Repeat. #Community #Innovation,300,6,33
+POST109,Instagram,Carousel,2026-01-28 20:00:00,What are you creating this week?,464,66,45
+POST110,LinkedIn,Video,2026-01-31 12:00:00,✨ How we turned feedback into action What do you think? 🚀,81,5,54
+POST111,X,Image,2026-02-03 17:00:00,What would you add to this list? #Design #Growth,318,14,37
+POST112,Instagram,Image,2026-02-06 09:00:00,Behind the scenes of our latest project,39,37,11
+POST113,LinkedIn,Text,2026-02-09 14:00:00,A lesson our team learned this month,30,32,28
+POST114,X,Carousel,2026-02-12 19:00:00,Here is a simple way to start #Growth #Teamwork,0,0,0
+POST115,Instagram,Video,2026-02-15 11:00:00,A community built on creativity What do you think?,288,27,20
+POST116,LinkedIn,Video,2026-02-18 16:00:00,A practical framework for better decisions,62,21,2
+POST117,X,Image,2026-02-21 08:00:00,What would you add to this list? #Design #Growth,246,32,34
+POST118,Instagram,Text,2026-02-24 13:00:00,The details make the difference,262,5,17
+POST119,LinkedIn,Carousel,2026-02-27 18:00:00, ,290,45,21
+POST120,X,Carousel,2026-03-02 10:00:00,What would you add to this list? #Community #Ideas What do you think?,205,22,18

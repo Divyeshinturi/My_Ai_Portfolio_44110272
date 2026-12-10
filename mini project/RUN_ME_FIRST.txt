@@ -1,0 +1,20 @@
+POSTPULSE — QUICK START
+
+1. Extract this ZIP and open the folder in VS Code.
+2. In the terminal, run:
+      python -m venv .venv
+      .venv\\Scripts\\activate
+      pip install -r requirements.txt
+3. Copy .streamlit/secrets.toml.example to .streamlit/secrets.toml.
+4. Put your own Groq API key in secrets.toml:
+      GROQ_API_KEY = "YOUR_REAL_KEY"
+      GROQ_MODEL = "llama-3.3-70b-versatile"
+5. Run:
+      streamlit run app.py
+
+The included sample dataset contains 120 synthetic posts. The dashboard and Pandas analysis work without a key. Generating the five AI ideas requires a valid Groq API key and internet access.
+
+Run offline tests with:
+      pytest -q
+
+Never share or commit your real API key. Read README.md for the full setup and methodology.
