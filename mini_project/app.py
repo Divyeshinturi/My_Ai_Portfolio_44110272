@@ -2,6 +2,7 @@ import json
 import os
 import re
 from datetime import datetime
+from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
@@ -46,7 +47,7 @@ def load_and_validate(uploaded_file, use_sample):
         df = pd.read_csv(uploaded_file)
         source = uploaded_file.name
     elif use_sample:
-        df = pd.read_csv("data/social_posts.csv")
+        df = pd.read_csv(Path(__file__).resolve().parent / "data" / "social_posts.csv")
         source = "Built-in sample dataset"
     else:
         return None, "Upload a CSV or select the sample dataset."
